@@ -1,0 +1,11 @@
+State,District,Market,Commodity,Variety,Grade,Arrival_Date,Min_x0020_Price,Max_x0020_Price,Modal_x0020_Price
+Telangana,Siddipet,Vantamamidi APMC,Tomato,Tomato,Local,08/12/2026,900.0,900.0,900.0
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Tomato,Tomato,Local,08/12/2026,1900.0,1900.0,1900.0
+Telangana,Ranga Reddy,Shankarapally APMC,Tomato,Local,Local,08/12/2026,1500.0,2000.0,1750.0
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Tomato,Other,Grade A,08/12/2026,1900.0,1900.0,1900.0
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Tomato,Other,Medium,08/12/2026,1900.0,1900.0,1900.0
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Tomato,Deshi,Grade A,08/12/2026,1900.0,1900.0,1900.0
+Telangana,Khammam,"Pavilion Ground,Khammam,RBZ",Tomato,Deshi,FAQ,08/12/2026,3000.0,3000.0,3000.0
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,Deshi,Local,08/12/2026,3000.0,3000.0,3000.0
+Telangana,Adilabad,Adilabad (Rythu Bazar),Tomato,Local,Local,08/12/2026,2500.0,3000.0,2500.0
+Telangana,Khammam,"Sattupalli (Ramalayam),RBZ",Tomato,Tomato,FAQ,08/12/2026,3400.0,3400.0,3400.0

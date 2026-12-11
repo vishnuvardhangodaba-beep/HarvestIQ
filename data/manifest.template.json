@@ -1,0 +1,14 @@
+{
+  "status": "awaiting_official_source_file",
+  "source_url": "https://www.data.gov.in/resource/variety-wise-daily-market-prices-data-commodity",
+  "download_date": null,
+  "dataset_period": {
+    "from": null,
+    "to": null
+  },
+  "file_format": "CSV (confirm from downloaded file)",
+  "license": "Government Open Data License - India (confirm on resource download)",
+  "record_count": null,
+  "cleaning_operations": [],
+  "note": "This is a manifest template only, not a claim that source data was downloaded or prepared. The preparation script writes an evidence-based manifest after a real source CSV is supplied."
+}

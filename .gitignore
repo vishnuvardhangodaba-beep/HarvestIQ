@@ -1,0 +1,35 @@
+**/node_modules/
+**/.venv/
+**/__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+**/dist/
+**/coverage/
+**/.pytest_cache/
+**/.vite/
+*.log
+.DS_Store
+
+# Local credentials and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.p8
+
+# Local credentials and provider secrets
+**/credentials/
+**/secrets/
+**/credentials.json
+**/service-account*.json
+
+# Private user uploads
+**/uploads/
+**/private-uploads/
+**/private_uploads/
+
+# Generated temporary files and local tooling runtime data
+/tmp/
+.github/modernize/.runtime/

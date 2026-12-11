@@ -1,0 +1,27 @@
+.ai-assistant{display:grid;gap:13px;margin:4px 0 24px;min-width:0}
+.assistant-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+.assistant-heading h2{font:700 20px Manrope,sans-serif;color:#244b35;margin:6px 0}
+.assistant-heading p{font-size:11px;line-height:1.6;color:#78857b;margin:0}
+.assistant-heading button{cursor:pointer;flex:none}.assistant-heading button:disabled{opacity:.55;cursor:default}
+.assistant-trust-note{background:#edf4ee;border:1px solid #dce8dd;border-radius:8px;padding:11px 13px;color:#4f6956;font-size:10px;line-height:1.55}
+.assistant-thread{display:flex;flex-direction:column;gap:12px;min-height:340px;max-height:58vh;overflow-y:auto;background:#fff;border:1px solid #e5ebe5;border-radius:10px;padding:16px;scroll-behavior:smooth}
+.assistant-welcome{margin:auto;max-width:650px;text-align:center;padding:15px}
+.assistant-welcome>span{font-size:25px;color:#538568}.assistant-welcome h3{font:700 16px Manrope,sans-serif;color:#2c4e38;margin:9px 0 5px}.assistant-welcome p{font-size:11px;color:#7d8980;margin:0 0 14px}
+.assistant-prompts{display:flex;justify-content:center;flex-wrap:wrap;gap:7px}
+.assistant-prompts button{border:1px solid #dce7dd;background:#f8fbf7;border-radius:999px;padding:8px 11px;color:#526c58;font:500 10px 'DM Sans',sans-serif;cursor:pointer;text-align:left}
+.assistant-prompts button:hover{background:#edf4ee}.assistant-prompts button:disabled{opacity:.55;cursor:default}
+.assistant-message{max-width:min(820px,92%);border-radius:10px;padding:12px 14px;line-height:1.6}
+.assistant-message.user{align-self:flex-end;background:#eaf2e9;color:#2e4936}.assistant-message.assistant{align-self:flex-start;background:#f7f8f5;border:1px solid #e8ece6;color:#3d4f41}
+.assistant-message-label{display:flex;align-items:center;gap:9px;font-size:9px;font-weight:700;color:#55705b}.assistant-message-label small{font-weight:400;color:#8a958b}.assistant-message p{white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px;margin:6px 0 0}
+.assistant-evidence{margin-top:10px;border-top:1px solid #e4e9e2;padding-top:8px;font-size:9px;color:#6b796d}.assistant-evidence summary{cursor:pointer;font-weight:700}.assistant-evidence>div{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.assistant-evidence span{background:#fff;border:1px solid #e3e9e2;border-radius:5px;padding:4px 6px}.assistant-evidence small{font-size:9px}.assistant-disclaimer{display:block;margin-top:8px;font-size:9px;color:#7e8980;line-height:1.5}
+.assistant-loading{display:flex;align-items:center;gap:9px;align-self:flex-start;color:#78857b;font-size:10px;padding:4px}.assistant-spinner{width:13px;height:13px;border:2px solid #d5e2d6;border-top-color:#4e8058;border-radius:50%;animation:assistant-spin .8s linear infinite}@keyframes assistant-spin{to{transform:rotate(360deg)}}
+.assistant-prompts-compact{justify-content:flex-start}
+.assistant-compose{display:flex;flex-direction:column;align-items:stretch;gap:10px;width:100%;min-width:0;box-sizing:border-box;background:#fff;border:1px solid #e2e9e2;border-radius:9px;padding:12px}
+.assistant-compose-label{display:block;width:100%;font-size:11px;font-weight:700;color:#526c58}
+.assistant-compose textarea{display:block;width:100%;min-width:0;min-height:80px;max-height:220px;box-sizing:border-box;resize:vertical;border:1px solid #e0e7e0;border-radius:6px;outline:0;padding:10px;color:#32483a;background:#fff;font:12px/1.55 'DM Sans',sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;cursor:text}
+.assistant-compose textarea:focus{border-color:#87a98b;box-shadow:0 0 0 2px #87a98b22}
+.assistant-compose textarea::placeholder{color:#89958b;opacity:1}
+.assistant-compose button{display:block;width:100%;min-width:0;cursor:pointer}
+.assistant-compose button:disabled{opacity:.55;cursor:default}
+.assistant-safety{margin:0;color:#879188;font-size:9px;line-height:1.5}
+@media(max-width:640px){.assistant-heading{flex-direction:column}.assistant-thread{min-height:300px;max-height:55vh;padding:11px}.assistant-message{max-width:100%}.assistant-prompts-compact{display:none}.assistant-welcome{padding:8px}.assistant-prompts:not(.assistant-prompts-compact){justify-content:stretch}.assistant-prompts:not(.assistant-prompts-compact) button{width:100%;border-radius:8px}}
